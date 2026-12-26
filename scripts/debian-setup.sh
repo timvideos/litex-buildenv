@@ -28,7 +28,7 @@ apt-get install -y build-essential
 apt-get install -y gtkwave
 
 # FIXME: What needs python-yaml!?
-apt-get install -y python-yaml
+apt-get install -y python3-yaml
 
 # aftpd is needed for tftp booting firmware
 apt-get install -y atftpd
